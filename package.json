@@ -1,0 +1,15 @@
+{
+  "name": "medicine-api-node",
+  "version": "1.0.0",
+  "description": "Simple Online Medicine Ordering and Pharmacy Management System API - vanilla Node.js (no Express), MySQL via XAMPP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed-admin": "node seed_admin.js",
+    "smoke-test": "node smoke-test.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.11.0",
+    "bcryptjs": "^2.4.3"
+  }
+}
