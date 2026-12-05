@@ -1,3 +1,11 @@
+## Group Members
+
+1. kibreab gebremedhine – rcd/0605/2017
+2. Amina hayatadin    -Red/0592/2017
+3.tewodros biruk     -rcd/0636/2017
+4.sofoniyas birhan    -rcd/0635/2017
+5.Anes nurahmed       -rcd/0048/2018
+
 # Online Medicine Ordering and Pharmacy Management System — API (vanilla Node.js, no Express)
 
 Plain Node.js (no framework) REST-style API using the built-in `http` module
