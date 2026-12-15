@@ -1,0 +1,18 @@
+4. Proposed Team Extensions
+The following two features are proposed as additional improvements. They are not represented as already implemented in the supplied backend. They can be considered for a future development stage.
+Extension 1: Medicine Batch and Expiry-Date Management
+Description: Extend inventory management to record medicine batch numbers, expiry dates, and quantities for each batch. The administrator can view items that are approaching expiry and identify expired stock.
+Proposed functions:
+• Record batch number and expiry date when medicine stock is received.
+• Display medicines with approaching or passed expiry dates.
+• Provide alerts on the administrator dashboard.
+• Allow authorized staff to review and update batch stock.
+Benefit: Improves inventory control and helps pharmacy staff identify expiry-related stock risks early.
+Extension 2: Customer Order Notifications
+Description: Add an in-app notification feature, with optional email notifications if an email service is configured. Customers will be informed when important order events occur.
+Proposed functions:
+• Notify customers when an order is received.
+• Notify customers when a prescription-required order has been verified.
+• Notify customers when an order moves to processing, shipped, delivered, or cancelled.
+• Keep a notification history in the customer’s account.
+Benefit: Improves communication and helps customers follow the progress of their orders.
