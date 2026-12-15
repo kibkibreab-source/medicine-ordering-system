@@ -1,0 +1,8 @@
+. Introduction and Project Overview
+The Online Medicine Ordering and Pharmacy Management System is designed to support customers in browsing medicines and placing orders, while allowing authorized pharmacy administrators to manage medicine records, categories, customer accounts, orders, and basic system statistics.
+The submitted backend repository was reviewed for this plan. It is implemented using vanilla Node.js with the built-in HTTP module and MySQL through the mysql2 package. The API is organized into modules for authentication, categories, medicines, orders, users, and statistics. The database is named medicine_db and contains six main tables: users, categories, medicines, orders, order_items, and sessions.
+This Phase 2 document describes the proposed customer and administrator interface pages that will connect to the existing backend API. The uploaded repository contains backend/API and database files; it does not include the completed customer-facing HTML/CSS/JavaScript frontend. Therefore, the wireframes in this document are design plans for the frontend to be developed.
+
+
+. Conclusion
+This Phase 2 plan is based on the actual Online Medicine Ordering and Pharmacy Management System backend provided by the group. It identifies the customer and administrator pages needed to use the existing API, maps the system functions to those pages, and presents desktop and mobile wireframes. The proposed batch and expiry-date management feature and customer order notifications are additional improvements for future development. This plan will guide the team when designing and implementing the frontend.
